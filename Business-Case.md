@@ -6,7 +6,7 @@ Imagine a marketplace where remittances for goods and services didn't require a 
 
 Normally remittances are sent between trusted family members - Family Member A in the United States sends Family Member B in Tanzania a previously agreed upon amount of Money and Family Member A trusts that Family Member B will use the funds for goods and services that will support the well-being of the family, such as paying rent or purchasing groceries.
 
-**While many, many people in addition to the 230 million would likely be willing to engage in supporting others needs and well being across boarders, due to a lack of trust and ability to validate transactions of money for goods/services from afar, a large population is excluded from engaging. **
+**While many, many people in addition to the 230 million would likely be willing to engage in supporting others needs and well being across boarders, due to a lack of trust and ability to validate transactions of money for goods/services from afar, a large population is excluded from engaging.**
 
 In this new market place, Family Member B would post needed groceries, and I as a complete stranger, could arrange to purchase these groceries from the grocery store (the Vendor), and get confirmation of when those groceries were received by Family Member B.
 
