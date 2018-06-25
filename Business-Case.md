@@ -18,6 +18,8 @@ _Please explain the business problem or opportunity in business terms without te
 
 I am not aware of a current solution, but we need to do more research.
 
+BitPesa's [TransferZero](https://public.bitpesa.co/solutions/transferzero/) looks like it might provide the platform for launch a remittance application - but I don't see evidence of supporting the problem statement above.
+
 _If there are systems in place today which automate the above business problem/opportunity, please explain what exists._
 
 **Why Distributed Ledger Technology?**
