@@ -48,6 +48,7 @@ References:
 * https://qz.com/775159/theres-a-500-billion-remittance-market-and-bitcoin-startups-want-in-on-it/
 * https://en.wikipedia.org/wiki/Remittance
 * https://www.invisionapp.com/blog/user-experience-blockchain/?utm_campaign=Weekly%20Digest&utm_source=hs_email&utm_medium=email&utm_content=58417390&_hsenc=p2ANqtz-8B3sdUR9deuDNL9QOY2nlxqlHAa4l0fCz58Zu2Jll2qNKtd9ZcfmzUF3XMljr4g2ZDAcNi3lhz5885xhIOpCgK7EXmhg&_hsmi=58417390
+* http://bitcoinafrica.io/bitcoin-in-africa/
 
 
 _Please use this section to add references for standards or well-defined mechanisms. In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs). Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary. It is highly suggested that you define any terms, abbreviations that are not commonly used in order to ensure that your user story is understood properly._
