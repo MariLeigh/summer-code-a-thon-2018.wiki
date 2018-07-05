@@ -26,9 +26,15 @@ BitPesa's [TransferZero](https://public.bitpesa.co/solutions/transferzero/) look
 
 **Why Distributed Ledger Technology?**
 
-I believe DLT would help in this scenario because it can allow transactions between parties that do not know/trust each other, and with the use of keys, assets/goods/services can be transferred and documented in the immutable ledger.
+DLT would help solve the issues presented in the previous scenarios because several of its features were designed with focus on those problems:
 
-_Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using distributed ledger technology._
+* It can allow transactions between parties that do not know/trust each other: Parties can be identified uniquely by their addresses/keys so it's not necessary for senders/receivers to know each other directly.
+
+* With the use of keys, assets/goods/services can be transferred and documented in the immutable ledger: Every transaction is stored as part of the Blockchain along with the identifiers of the sender/recipient of the transactions, which allows for easy auditing if needed.
+
+* Decentralization: There is no need for any party to have a physical presence in location, senders/vendors can be anywhere in the world and receivers can be part of the network as long as they have an access point to the internet, like a smartphone.
+
+* Fraud prevention: With the use of smart contracts, senders and vendors can guarantee the integrity of the transactions. A vendor won't get paid until it sends the goods to the receiver, and a sender cannot back out of a transaction after the fact because the ether will be held in escrow and send to the vendor immediately as soon as the conditions of the contract are met.
 
 **Opportunity/Justification - PENDING**
 
