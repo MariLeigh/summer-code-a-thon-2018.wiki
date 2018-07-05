@@ -1,6 +1,6 @@
 **Section 1 - Problem Statement**
 
-In 2015, 230 million people engaged in the remittances market,with a value of over 500 billion dollars. While there is currently a lot of attention on the space for reducing the cost of sending money to family/friends across boarders, there are many people that do not engage in this market due to a lack of trust or validation that money will be used in the intended way. 
+In 2015, 230 million people engaged in the remittances market, with a value of over 500 billion dollars. While there is currently a lot of attention on the space for reducing the cost of sending money to family/friends across borders, there are many people that do not engage in this market due to a lack of trust or validation that money will be used in the intended way. 
 
 Imagine a marketplace where remittances for goods and services didn't require a trusted relationship between the individual sending the money and the person receiving the service. 
 
@@ -10,17 +10,19 @@ Normally remittances are sent between trusted family members - Family Member A i
 
 In this new market place, Family Member B would post needed groceries, and I as a complete stranger, could arrange to purchase these groceries from the grocery store (the Vendor), and get confirmation of when those groceries were received by Family Member B.
 
-This concept can also be taken down to a domestic scale - How many times have you been asked for money on the street, but were unwilling to give it to the person because you weren't confident as to where they were going to spend it? Would they use it to buy food or would it go to drugs or other illicit activities? How could an giver, a vendor, and a receiver work together to ultimate fulfill a need of the receiver without there being doubt around how the money of the giver is being used?
-
-_Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger._
+This concept can also be taken down to a domestic scale - How many times have you been asked for money on the street, but were unwilling to give it to the person because you weren't confident as to where they were going to spend it? Would they use it to buy food or would it go to drugs or other illicit activities? How could a sender, a vendor, and a receiver work together to ultimate fulfill a need of the receiver without there being doubt around how the money of the sender is being used? 
 
 **Current Solution**
 
-I am not aware of a current solution, but we need to do more research.
+The classic solutions for remittance sending present several of the issues mentioned above:
+
+* Bank transfers: This requires the sender to know the bank account of the receiver and trust that the money sent will be used for the intended purposes, like in the case of sending money to family and friends. Bank transfer can take several days to clear and carry substantial fees, in particular in the case of international transfers.
+
+* Money transfer services: Companies like Western Union or Xoom offer to send money in person or online by working in conjunction with banks and other outlets that perform the role of intermediaries to deliver the money. As with bank transfers, the sender needs to know the identity and the account of the receiver and trust that the money will be well used. These services also charge fees but the transfers can be executed in a more expedited manner, in some cases even in the same day, but sometimes they require a physical presence in the location to deliver the money in person or a partnership with a local bank, which limits the locations that the service can reach.
+
+* NGOs: Donating money to a non-profit organization that does work on the ground in a location that the sender wants to help does not require to know the identity of the specific people that will receive the goods, but there is also not a lot of clarity around how the money is spend. Non-profits have overhead and it is difficult to determine how much of the sender's money is actually spend on goods. This is also an inefficient process as it could potentially take months for the receivers to see the benefits.
 
 BitPesa's [TransferZero](https://public.bitpesa.co/solutions/transferzero/) looks like it might provide the platform for launch a remittance application - but I don't see evidence of supporting the problem statement above.
-
-_If there are systems in place today which automate the above business problem/opportunity, please explain what exists._
 
 **Why Distributed Ledger Technology?**
 
@@ -28,15 +30,15 @@ I believe DLT would help in this scenario because it can allow transactions betw
 
 _Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using distributed ledger technology._
 
-**Opportunity/Justification**
+**Opportunity/Justification - PENDING**
 
 _Use this section to give details that support the value of pursuing these user stories using distributed ledger technology. Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data._
 
-**Section 2 - User Stories and Requirements**
+**Section 2 - User Stories and Requirements - PENDING**
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
-**Section 3 - Requirements Not Related to User Stories**
+**Section 3 - Requirements Not Related to User Stories - PENDING**
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
