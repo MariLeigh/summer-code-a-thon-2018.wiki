@@ -48,7 +48,10 @@ _Please explain this use case using actors and interactions and assuming the ide
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
-**Section 4 - External References and Glossary**
+**Section 4 - Assumptions**
+* vendors in our marketplace can deal with things like taxes and import/export fees if they are trying to ship items to another country
+
+**Section 5 - External References and Glossary**
 
 References:
 
