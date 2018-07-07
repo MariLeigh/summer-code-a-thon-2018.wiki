@@ -42,14 +42,53 @@ _Use this section to give details that support the value of pursuing these user 
 
 **Section 2 - User Stories and Requirements - PENDING**
 
+MVP: looking to do transaction for 1 item for 1 person
+
+Donor
+
+* registers for an account (including their wallet information)
+* browses catalog of items
+* can select one item to pay for
+* can check out
+_*  during check out - call to smart contract is made, between donor and vendor and amount held in escrow
+*conditions of smart contract - the vendor has shipped the product, requestor has received, expiration if not fulfilled, if vendor is out of stock or item is unavailable
+
+Vendor
+
+* onboarding through an onboard page - (includes registration of wallet)
+* logs in and adds items to the catalog
+* Vendor can confirm that a product was shipped
+* vendor is notified when smart contract is met and funds have been deposited in the order history
+
+Receiver
+
+* recievers can register (no wallet needed) but with some identifier for shipping, etc.
+* reciever can browse from available items and select what they need; priorizing closer vendors (creating their wish list)
+* wish list has status (pending, on it's way etc.)
+* user can confirm that they got the item
+
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
 **Section 3 - Requirements Not Related to User Stories - PENDING**
+
+* vendor is able to change if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
+* vendor offers pick up in addition to shipping
+* messaging between donor and vendor to keep them updated on progress of the transaction
+* rating system for receivers or vendors (to mitigate people receiving the product, but not logging it as received)
+* pick up points for when a physical address isn't available
+* for picking items, be able to prioritize needs and have time sensitivity
+* have a wallet by default for receivor in case there is someone that wants to send them money, and not
+* concept of account types: for donor, receiver, vendor
+* an incentive is to only hvae receivers able to create a new order once they have received the item
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
 **Section 4 - Assumptions**
 * vendors in our marketplace can deal with things like taxes and import/export fees if they are trying to ship items to another country
+* donor has a wallet and has ether in order to start
+* vendor is trusted
+* vendor can ship product to requestor
+* receiver assumes they are who they say they are, and that they have a physical location to ship to
 
 **Section 5 - External References and Glossary**
 
@@ -65,3 +104,7 @@ References:
 _Please use this section to add references for standards or well-defined mechanisms. In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs). Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary. It is highly suggested that you define any terms, abbreviations that are not commonly used in order to ensure that your user story is understood properly._
 
 _Provide a list of acronyms, their expansions, and what they actually mean in general language here. Define any terms that are specific to your problem domain. If there are devices, appliances, or software stacks that you expect to interact with Hyperledger, list them here._
+
+Section 6: Questions to Answer:
+* Does a wallet have API functionality?
+* What happens if the package doesn't arrive? - how do we mitigate risk to vendors.
