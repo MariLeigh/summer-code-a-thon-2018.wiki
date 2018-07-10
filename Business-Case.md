@@ -108,6 +108,10 @@ _Provide a list of acronyms, their expansions, and what they actually mean in ge
 Section 6: Questions to Answer/future considerations:
 * Does a wallet have API functionality?
 * What happens if the package doesn't arrive? - how do we mitigate risk to vendors
-* A use case for variable cost services would be interesting to think about  - ie wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere. 
+* A use case for variable cost services would be interesting to think about  - ie (wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere, or in general with aid disbursement - wanting money to be spent wisely and that the work is validated). 
 
 A smart contract seem to lend itself to this type of set up where the money is put in escrow and then releases to the medical provider or plumber once the service/treatment in complete. We'd have to think through the incentive of the vendor to perform services in advance of getting paid.
+
+The idea would be to have a receiver put out a request --> a donor/pool of donors would be able to put the money up front --> a vendor could either be asked to pick up the agreement, or in the case of a plumber, they could self select to engage on the work.
+
+This escrow fund could be contributed to by a pool of donors
