@@ -46,26 +46,26 @@ MVP: looking to do transaction for 1 item for 1 person
 
 Donor
 
-* registers for an account (including their wallet information)
-* browses catalog of items
-* can select one item to pay for
-* can check out
+* registers for an account (including their wallet information) - Added to Trello
+* browses catalog of items - Added to Trello
+* can select one item to pay for - Added to Trello
+* can check out - Added to Trello
 _*  during check out - call to smart contract is made, between donor and vendor and amount held in escrow
-*conditions of smart contract - the vendor has shipped the product, requestor has received, expiration if not fulfilled, if vendor is out of stock or item is unavailable
+*conditions of smart contract - the vendor has shipped the product, requestor has received, expiration if not fulfilled, if vendor is out of stock or item is unavailable - Added to Trello
 
 Vendor
 
-* onboarding through an onboard page - (includes registration of wallet)
-* logs in and adds items to the catalog
-* Vendor can confirm that a product was shipped
-* vendor is notified when smart contract is met and funds have been deposited in the order history
+* onboarding through an onboard page - (includes registration of wallet) - Added to Trello
+* logs in and adds items to the catalog - Added to Trello
+* Vendor can confirm that a product was shipped - Added to Trello
+* vendor is notified when smart contract is met and funds have been deposited in the order history - Added to Trello
 
 Receiver
 
-* recievers can register (no wallet needed) but with some identifier for shipping, etc.
-* reciever can browse from available items and select what they need; priorizing closer vendors (creating their wish list)
-* wish list has status (pending, on it's way etc.)
-* user can confirm that they got the item
+* recievers can register (no wallet needed) but with some identifier for shipping, etc. - Added to Trello
+* reciever can browse from available items and select what they need; priorizing closer vendors (creating their wish list) - Added to Trello
+* wish list has status (pending, on it's way etc.) - Added to Trello
+* user can confirm that they got the item - Added to Trello
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
