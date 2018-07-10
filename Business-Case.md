@@ -77,9 +77,9 @@ _Please explain this use case using actors and interactions and assuming the ide
 * rating system for receivers or vendors (to mitigate people receiving the product, but not logging it as received)
 * pick up points for when a physical address isn't available
 * for picking items, be able to prioritize needs and have time sensitivity
-* have a wallet by default for receivor in case there is someone that wants to send them money, and not
+* have a wallet by default for receiver in case there is someone that wants to send them money, and not
 * concept of account types: for donor, receiver, vendor
-* an incentive is to only hvae receivers able to create a new order once they have received the item
+* an incentive is to only have receivers able to create a new order once they have received the item
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
@@ -105,6 +105,9 @@ _Please use this section to add references for standards or well-defined mechani
 
 _Provide a list of acronyms, their expansions, and what they actually mean in general language here. Define any terms that are specific to your problem domain. If there are devices, appliances, or software stacks that you expect to interact with Hyperledger, list them here._
 
-Section 6: Questions to Answer:
+Section 6: Questions to Answer/future considerations:
 * Does a wallet have API functionality?
-* What happens if the package doesn't arrive? - how do we mitigate risk to vendors.
+* What happens if the package doesn't arrive? - how do we mitigate risk to vendors
+* A use case for variable cost services would be interesting to think about  - ie wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere. 
+
+A smart contract seem to lend itself to this type of set up where the money is put in escrow and then releases to the medical provider or plumber once the service/treatment in complete. We'd have to think through the incentive of the vendor to perform services in advance of getting paid.
