@@ -80,6 +80,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 * have a wallet by default for receiver in case there is someone that wants to send them money, and not
 * concept of account types: for donor, receiver, vendor
 * an incentive is to only have receivers able to create a new order once they have received the item
+*
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
@@ -109,9 +110,55 @@ Section 6: Questions to Answer/future considerations:
 * Does a wallet have API functionality?
 * What happens if the package doesn't arrive? - how do we mitigate risk to vendors
 * A use case for variable cost services would be interesting to think about  - ie (wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere, or in general with aid disbursement - wanting money to be spent wisely and that the work is validated). 
+*what will our backend look like? - All blockchain based or a DB for items, etc? Like
 
 A smart contract seem to lend itself to this type of set up where the money is put in escrow and then releases to the medical provider or plumber once the service/treatment in complete. We'd have to think through the incentive of the vendor to perform services in advance of getting paid.
 
 The idea would be to have a receiver put out a request --> a donor/pool of donors would be able to put the money up front --> a vendor could either be asked to pick up the agreement, or in the case of a plumber, they could self select to engage on the work.
 
 This escrow fund could be contributed to by a pool of donors
+
+Calls
+Elements
+Page
+
+RECEIVER
+1. Receiver lands on catalog page
+*pages: catalog page - includes items available to everyone; wish list - unique to the
+
+2. Receiver can select the item that is placed on wish list
+*in list: item, vendor, location of vendor, cost, rating, picture
+Once item is selected - where does that data live - Perla to review
+3. Modal pops up to be able to select item
+*Press button to "Save to my wish list"
+*Deletion of item will be possible from catalog page
+QUESTIONS:
+*Can we use just blockchain for the back end
+
+DONOR
+1. Donor starts on catalog page that shows only items that are one someones wishlist
+show the items that have been requested
+2. 2-step confirmation of purchase with legal
+*selects item
+*clicks purchase
+*Legal detail/confirmation screen pops up
+*user clicks to confirm transaction
+*confirmation screen - your transaction is complete with status pending
+
+For
+
+
+For Later:
+Receiver
+*page for wish list for receiver
+*rating system for vendor in item list
+*limit showing items to receivers to those that are in a certain 
+Donor
+*mini donor dashboard at log in to see status of all transactions
+*what data will be required for fulfilling the smart contract at each step of the process
+
+Form
+*shipment #
+*date
+*timestamp
+*check box for pick up
