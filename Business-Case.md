@@ -95,7 +95,7 @@ DONOR
 *Legal detail/confirmation screen pops up
 *user clicks to confirm transaction
 *confirmation screen - your transaction is complete with status pending
-
+VENDOR - See Trello
 
 Form
 *shipment #
