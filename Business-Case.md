@@ -40,7 +40,7 @@ DLT would help solve the issues presented in the previous scenarios because seve
 
 _Use this section to give details that support the value of pursuing these user stories using distributed ledger technology. Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data._
 
-**Section 2 - User Stories and Requirements - PENDING**
+**Section 2 - User Stories and Requirements - SEE TRELLO FOR LATEST UPDATES**
 
 MVP: looking to do transaction for 1 item for 1 person
 
@@ -69,18 +69,17 @@ Receiver
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
-**Section 3 - Requirements Not Related to User Stories - PENDING**
+**Section 3 - Requirements Not Related to User Stories - IN PROGRESS**
 
-* vendor is able to change if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
-* vendor offers pick up in addition to shipping
-* messaging between donor and vendor to keep them updated on progress of the transaction
-* rating system for receivers or vendors (to mitigate people receiving the product, but not logging it as received)
-* pick up points for when a physical address isn't available
-* for picking items, be able to prioritize needs and have time sensitivity
-* have a wallet by default for receiver in case there is someone that wants to send them money, and not
-* concept of account types: for donor, receiver, vendor
-* an incentive is to only have receivers able to create a new order once they have received the item
-*
+* vendor is able to change list of available items if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
+* vendor offers a pick up option in addition to shipping
+* send notifications to donor and vendor to keep them updated on progress of the transaction
+* create a rating system for receivers or vendors (to mitigate potential fraud, ie people receiving the product, but not logging it as received)
+* for the receiver provide pick up points for when a physical address isn't available
+* for the receiver when selecting items, be able to prioritize by urgency of need and time sensitivity
+* for the receiver, have a default wallet created in case there is someone that wants to send them money, and not assets/items
+* there will be 3 types of accounts: for donor, receiver, vendor
+* For the receiver, as a fraud prevention mechanism, we could give receivers the ability to create a new order only once they have received the item
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
