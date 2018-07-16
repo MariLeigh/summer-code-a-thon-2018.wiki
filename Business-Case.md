@@ -67,9 +67,46 @@ Receiver
 * wish list has status (pending, on it's way etc.) - Added to Trello
 * user can confirm that they got the item - Added to Trello
 
+**Workflow session from 6/10**
+
+Items to consider with each workflow:
+
+* Calls
+* Elements
+* Page
+
+RECEIVER
+1. Receiver lands on catalog page
+*pages: catalog page - includes items available to everyone; wish list - unique to the
+2. Receiver can select the item that is placed on wish list
+*in list: item, vendor, location of vendor, cost, rating, picture
+Once item is selected - where does that data live - Perla to review
+3. Modal pops up to be able to select item
+*Press button to "Save to my wish list"
+*Deletion of item will be possible from catalog page
+QUESTIONS:
+*Can we use just blockchain for the back end on this workflow or will we need another DB solution - Perla is looking into this
+
+DONOR
+1. Donor starts on catalog page that shows only items that are on someones wish list
+2. 2-step confirmation of purchase with legal warning/awareness
+*selects item
+*clicks purchase
+*Legal detail/confirmation screen pops up
+*user clicks to confirm transaction
+*confirmation screen - your transaction is complete with status pending
+
+
+Form
+*shipment #
+*date
+*timestamp
+*check box for pick up
+
+
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
-**Section 3 - Requirements Not Related to User Stories - IN PROGRESS**
+**Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
 
 * vendor is able to change list of available items if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
 * vendor offers a pick up option in addition to shipping
@@ -87,8 +124,15 @@ _It is useful to specify requirements that should be considered but may not be a
 * vendors in our marketplace can deal with things like taxes and import/export fees if they are trying to ship items to another country
 * donor has a wallet and has ether in order to start
 * vendor is trusted
-* vendor can ship product to requestor
-* receiver assumes they are who they say they are, and that they have a physical location to ship to
+* vendor can ship product to requester
+* receiver is who they say they are (we are not validating identity), and that they have a physical location to ship to
+
+*For a receiver have a webpage that displays their wish list
+*For receiver and donor, have a rating system for vendor in item list so they can use that information in their decision makint
+* For receivers looking at the catalog, limit showing items to those that are in a certain geographical area
+Donor
+*mini donor dashboard at log in to see status of all transactions
+*what data will be required for fulfilling the smart contract at each step of the process
 
 **Section 5 - External References and Glossary**
 
@@ -100,13 +144,12 @@ References:
 * https://www.invisionapp.com/blog/user-experience-blockchain/?utm_campaign=Weekly%20Digest&utm_source=hs_email&utm_medium=email&utm_content=58417390&_hsenc=p2ANqtz-8B3sdUR9deuDNL9QOY2nlxqlHAa4l0fCz58Zu2Jll2qNKtd9ZcfmzUF3XMljr4g2ZDAcNi3lhz5885xhIOpCgK7EXmhg&_hsmi=58417390
 * http://bitcoinafrica.io/bitcoin-in-africa/
 
-
 _Please use this section to add references for standards or well-defined mechanisms. In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs). Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary. It is highly suggested that you define any terms, abbreviations that are not commonly used in order to ensure that your user story is understood properly._
 
 _Provide a list of acronyms, their expansions, and what they actually mean in general language here. Define any terms that are specific to your problem domain. If there are devices, appliances, or software stacks that you expect to interact with Hyperledger, list them here._
 
 Section 6: Questions to Answer/future considerations:
-* Does a wallet have API functionality?
+* Does a wallet have API functionality for the website to connect with?
 * What happens if the package doesn't arrive? - how do we mitigate risk to vendors
 * A use case for variable cost services would be interesting to think about  - ie (wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere, or in general with aid disbursement - wanting money to be spent wisely and that the work is validated). 
 *what will our backend look like? - All blockchain based or a DB for items, etc? Like
@@ -116,48 +159,3 @@ A smart contract seem to lend itself to this type of set up where the money is p
 The idea would be to have a receiver put out a request --> a donor/pool of donors would be able to put the money up front --> a vendor could either be asked to pick up the agreement, or in the case of a plumber, they could self select to engage on the work.
 
 This escrow fund could be contributed to by a pool of donors
-
-Calls
-Elements
-Page
-
-RECEIVER
-1. Receiver lands on catalog page
-*pages: catalog page - includes items available to everyone; wish list - unique to the
-
-2. Receiver can select the item that is placed on wish list
-*in list: item, vendor, location of vendor, cost, rating, picture
-Once item is selected - where does that data live - Perla to review
-3. Modal pops up to be able to select item
-*Press button to "Save to my wish list"
-*Deletion of item will be possible from catalog page
-QUESTIONS:
-*Can we use just blockchain for the back end
-
-DONOR
-1. Donor starts on catalog page that shows only items that are one someones wishlist
-show the items that have been requested
-2. 2-step confirmation of purchase with legal
-*selects item
-*clicks purchase
-*Legal detail/confirmation screen pops up
-*user clicks to confirm transaction
-*confirmation screen - your transaction is complete with status pending
-
-For
-
-
-For Later:
-Receiver
-*page for wish list for receiver
-*rating system for vendor in item list
-*limit showing items to receivers to those that are in a certain 
-Donor
-*mini donor dashboard at log in to see status of all transactions
-*what data will be required for fulfilling the smart contract at each step of the process
-
-Form
-*shipment #
-*date
-*timestamp
-*check box for pick up
