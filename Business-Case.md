@@ -42,7 +42,7 @@ _Use this section to give details that support the value of pursuing these user 
 
 **Section 2 - User Stories and Requirements - SEE TRELLO FOR LATEST UPDATES**
 
-MVP: looking to do transaction for 1 item for 1 person
+**MVP: looking to do transaction for 1 item for 1 person**
 
 Donor
 
