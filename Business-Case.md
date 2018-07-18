@@ -95,6 +95,7 @@ DONOR
 *Legal detail/confirmation screen pops up
 *user clicks to confirm transaction
 *confirmation screen - your transaction is complete with status pending
+
 VENDOR - See Trello
 
 Form
@@ -103,6 +104,15 @@ Form
 *timestamp
 *check box for pick up
 
+DB solutions
+* Infura Node - an API into IPFS
+* Smartcontracts will store hashes for IPFS
+* IPFS will hold data for specific vendor, donor and item
+
+Alternative DB:
+* Cloud solution is an alternative
+* Big Chain DB
+* Ties DB
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
@@ -117,6 +127,8 @@ _Please explain this use case using actors and interactions and assuming the ide
 * for the receiver, have a default wallet created in case there is someone that wants to send them money, and not assets/items
 * there will be 3 types of accounts: for donor, receiver, vendor
 * For the receiver, as a fraud prevention mechanism, we could give receivers the ability to create a new order only once they have received the item
+*what is the payment mechanism to sustain the network? Charging donors? Vendors? Both?
+* trading 
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
