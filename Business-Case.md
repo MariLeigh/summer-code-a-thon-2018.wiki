@@ -125,6 +125,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 * for the receiver provide pick up points for when a physical address isn't available
 * for the receiver when selecting items, be able to prioritize by urgency of need and time sensitivity
 * for the receiver, have a default wallet created in case there is someone that wants to send them money, and not assets/items
+*scoping down the catalog to specific items
 * there will be 3 types of accounts: for donor, receiver, vendor
 * For the receiver, as a fraud prevention mechanism, we could give receivers the ability to create a new order only once they have received the item
 *what is the payment mechanism to sustain the network? Charging donors? Vendors? Both?
@@ -138,6 +139,7 @@ _It is useful to specify requirements that should be considered but may not be a
 * vendor is trusted
 * vendor can ship product to requester
 * receiver is who they say they are (we are not validating identity), and that they have a physical location to ship to
+* monetary value will remain consistent
 
 *For a receiver have a webpage that displays their wish list
 *For receiver and donor, have a rating system for vendor in item list so they can use that information in their decision makint
