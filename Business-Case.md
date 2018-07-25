@@ -114,6 +114,29 @@ Alternative DB:
 * Big Chain DB
 * Ties DB
 
+Questions
+-First of all I was not sure if the application is going to be fully decentralized or just the blockchain part? I mean are we going to serve the front end in a decentralized way too?
+* A centralized front end is possible, but there are limitations: a special browser is needed AND we'd have to manage private keys
+* Ethereum swarm is used for most applications at this time
+* Metamask is used in a decentralized solution
+* proposal is to stay with IPSF for now and then move to Ethereum swarm
+
+-Are we going to use IPFS for storing any kind of data? (items, users and their properties , users history,  rating…) 
+* yes, we are using IPFS to store all data front end pages and back end data
+-If we’ll use IPFS for storing every types of data, are all their hashes going to be stored in the blockchain or somewhere else?
+* Yes, the hashes for all data will be on blockchain along with the state of the smart contract
+
+Receiver Node
+* Ask for Anna: how can we use Infura or Metamask to leverage the ethereum nodes from a cell phone, and still be able to have an account for the receiver 1) they don't need to install their own node 2) they can still have an account
+* Receiver page will be a wrapper on top of this functionality
+* Anna to look into the whether the wallet is needed for a receiver
+
+3 types of smart contract
+When a donor wants to select an item
+When a vendor has to be paid (after the donor selects it and receiver marks it as received)
+When the the vendor adds items to the catalog
+
+In the final MVP - front end will call IFPS
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
@@ -129,7 +152,10 @@ _Please explain this use case using actors and interactions and assuming the ide
 * there will be 3 types of accounts: for donor, receiver, vendor
 * For the receiver, as a fraud prevention mechanism, we could give receivers the ability to create a new order only once they have received the item
 *what is the payment mechanism to sustain the network? Charging donors? Vendors? Both?
-* trading 
+* trading between receivers
+* How do we track inventory of items and how it impacts the smart contract for vendor adding items
+* are there options to not use smart contracts for vendors adding items or for donor selection of items?
+* Where will the  IPSF call live? - likely in the webpage content
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
