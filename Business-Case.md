@@ -136,7 +136,8 @@ When a donor wants to select an item
 When a vendor has to be paid (after the donor selects it and receiver marks it as received)
 When the the vendor adds items to the catalog
 
-In the final MVP - front end will call IFPS
+In the final MVP - front end will call IPFS
+
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
@@ -156,6 +157,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 * How do we track inventory of items and how it impacts the smart contract for vendor adding items
 * are there options to not use smart contracts for vendors adding items or for donor selection of items?
 * Where will the  IPSF call live? - likely in the webpage content
+*  In order to monetize the app and incentivize the vendors to pay fees we can provide them with data reports around their items like: which are the best selling items, what is the country/regions/cities that they ship the most to, what is the country/regions/cities of the donors that pay for the most orders, etc. To help them make their offerings more attractive to both donors and receivers. This is something that we should add to the business case document as a future feature, it would also require some data scraping from the transactions in the Blockchain
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
@@ -166,7 +168,6 @@ _It is useful to specify requirements that should be considered but may not be a
 * vendor can ship product to requester
 * receiver is who they say they are (we are not validating identity), and that they have a physical location to ship to
 * monetary value will remain consistent
-
 *For a receiver have a webpage that displays their wish list
 *For receiver and donor, have a rating system for vendor in item list so they can use that information in their decision makint
 * For receivers looking at the catalog, limit showing items to those that are in a certain geographical area
@@ -188,7 +189,7 @@ _Please use this section to add references for standards or well-defined mechani
 
 _Provide a list of acronyms, their expansions, and what they actually mean in general language here. Define any terms that are specific to your problem domain. If there are devices, appliances, or software stacks that you expect to interact with Hyperledger, list them here._
 
-Section 6: Questions to Answer/future considerations:
+**Section 6: Questions to Answer/future considerations**
 * Does a wallet have API functionality for the website to connect with?
 * What happens if the package doesn't arrive? - how do we mitigate risk to vendors
 * A use case for variable cost services would be interesting to think about  - ie (wanting to pay to a series of medical treatments when the cost is unknown upfront or I have no running water and need to call a plumber, but I need to know that there is funding to pay them otherwise, I'll do a workaround of bringing water in from elsewhere, or in general with aid disbursement - wanting money to be spent wisely and that the work is validated). 
@@ -199,3 +200,5 @@ A smart contract seem to lend itself to this type of set up where the money is p
 The idea would be to have a receiver put out a request --> a donor/pool of donors would be able to put the money up front --> a vendor could either be asked to pick up the agreement, or in the case of a plumber, they could self select to engage on the work.
 
 This escrow fund could be contributed to by a pool of donors
+
+* How are the 3rd party supply chain service providers (delivery companies or mail services) monitored and controlled so that they aren't overcharging? I know that this can be an issue for a number of impoverished areas and controlling their margin via the blockchain may lead to limiting the number of providers willing to work with the vendors
