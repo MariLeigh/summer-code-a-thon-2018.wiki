@@ -168,6 +168,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 * Mobile app to facilitate access to people in developing countries and using Status as mobile entry point into the mobile application: https://status.im/
 * Chatbot enabled functionality to allow folks to connect directly and connect a need to vendor/donor within a chat interface
 * Onboarding video using Animaker
+* an email notification to receiver that they need to log into the website to confirm the order
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
