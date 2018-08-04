@@ -111,6 +111,7 @@ DB solutions
 Test network solution
 
 * We will be using Ganache:https://truffleframework.com/docs/ganache/using
+
 Alternative DB:
 * Cloud solution is an alternative
 * Big Chain DB
