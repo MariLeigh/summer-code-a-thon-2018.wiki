@@ -105,10 +105,12 @@ Form
 *check box for pick up
 
 DB solutions
-* Infura Node - an API into IPFS
-* Smartcontracts will store hashes for IPFS
-* IPFS will hold data for specific vendor, donor and item
+* We will use Swarm for our data file storage solution and moving away from IPFS: https://swarm-guide.readthedocs.io/en/latest/introduction.html
+* Smartcontracts will store hashes and will hold data for specific vendor, donor and item
 
+Test network solution
+
+* We will be using Ganache:https://truffleframework.com/docs/ganache/using
 Alternative DB:
 * Cloud solution is an alternative
 * Big Chain DB
@@ -136,7 +138,7 @@ When a donor wants to select an item
 When a vendor has to be paid (after the donor selects it and receiver marks it as received)
 When the the vendor adds items to the catalog
 
-In the final MVP - front end will call IPFS
+In the final MVP - front end will call Swarm
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
