@@ -24,6 +24,7 @@ The classic solutions for remittance sending present several of the issues menti
 
 BitPesa's [TransferZero](https://public.bitpesa.co/solutions/transferzero/) looks like it might provide the platform for launch a remittance application - but I don't see evidence of supporting the problem statement above.
 
+WeCount: https://www.geekwire.com/2016/wecount-app-enables-direct-donations-essential-items-homeless-people/ looks at providing goods and services to the homeless population in Seattle
 **Why Distributed Ledger Technology?**
 
 DLT would help solve the issues presented in the previous scenarios because several of its features were designed with focus on those problems:
