@@ -61,10 +61,13 @@ Vendor
 * Vendor can confirm that a product was shipped - Added to Trello
 * vendor is notified when smart contract is met and funds have been deposited in the order history - Added to Trello
 
+Example Unit: Groceries for 1 person for 1 week:
+* This basket includes 1 pound of coffee, half pound of sugar, 4 cans of black beans, 2 cans of green beans, 2 pounds of quinoa, 2 pounds of pasta, 2 jars of pasta sauce, 4 cans of chicken, 1 bag of crackers, 2 cans of peaches, 2 cans of pears, 6 granola bars, and 1 package of chocolate chip cookies.
+
 Receiver
 
-* recievers can register (no wallet needed) but with some identifier for shipping, etc. - Added to Trello
-* reciever can browse from available items and select what they need; priorizing closer vendors (creating their wish list) - Added to Trello
+* receivers can register (no wallet needed) but with some identifier for shipping, etc. - Added to Trello
+* receiver can browse from available items and select what they need; prioritizing closer vendors (creating their wish list) - Added to Trello
 * wish list has status (pending, on it's way etc.) - Added to Trello
 * user can confirm that they got the item - Added to Trello
 
@@ -164,6 +167,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 *  In order to monetize the app and incentivize the vendors to pay fees we can provide them with data reports around their items like: which are the best selling items, what is the country/regions/cities that they ship the most to, what is the country/regions/cities of the donors that pay for the most orders, etc. To help them make their offerings more attractive to both donors and receivers. This is something that we should add to the business case document as a future feature, it would also require some data scraping from the transactions in the Blockchain
 * Mobile app to facilitate access to people in developing countries and using Status as mobile entry point into the mobile application: https://status.im/
 * Chatbot enabled functionality to allow folks to connect directly and connect a need to vendor/donor within a chat interface
+* Onboarding video using Animaker
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
@@ -175,7 +179,7 @@ _It is useful to specify requirements that should be considered but may not be a
 * receiver is who they say they are (we are not validating identity), and that they have a physical location to ship to
 * monetary value will remain consistent
 *For a receiver have a webpage that displays their wish list
-*For receiver and donor, have a rating system for vendor in item list so they can use that information in their decision makint
+*For receiver and donor, have a rating system for vendor in item list so they can use that information in their decision making
 * For receivers looking at the catalog, limit showing items to those that are in a certain geographical area
 Donor
 *mini donor dashboard at log in to see status of all transactions
