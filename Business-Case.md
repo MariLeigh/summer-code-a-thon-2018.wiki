@@ -147,6 +147,19 @@ In the final MVP - front end will call Swarm
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
+Copy for Receiver on screen 2
+Link to Mozilla
+Copy for Receiver on screen 6
+check back in 2-3 to confirm shipping or that you need to order another item
+
+Copy for Vendor on screen 2
+
+Copy for Donor on screen 2
+Copy for Donor on screen 4
+non refunable, final price, purchase
+Copy for Donor on screen 6
+check back frequently
+
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
 
 * vendor is able to change list of available items if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
@@ -169,6 +182,7 @@ _Please explain this use case using actors and interactions and assuming the ide
 * Chatbot enabled functionality to allow folks to connect directly and connect a need to vendor/donor within a chat interface
 * Onboarding video using Animaker
 * an email notification to receiver that they need to log into the website to confirm the order
+* Receiver will be automatically signed up for an Ethereum wallet as part of the onboarding - decided this is not part of MVP
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
