@@ -109,7 +109,8 @@ Form
 *check box for pick up
 
 DB solutions
-* We will use Swarm for our data file storage solution and moving away from IPFS: https://swarm-guide.readthedocs.io/en/latest/introduction.html
+* We figured out how to connect Ganache to Metamask in order to use the test keys that Ganache provides, this is done in the Settings of Ganache by changing the port number to 8545 and then changing the settings in Metamask to use port 8545, this is fine for private testing purposes but for general testing purposes we have decided to use Ropsten as our test network instead since Swarm cannot connect to Ganache. Rashin and Laura already have nodes in the Ropsten network and can connect to Swarm, Perla to set up a Ropsten node and deploy the smart contracts there.: https://swarm-guide.readthedocs.io/en/latest/introduction.html
+
 * Smartcontracts will store hashes and will hold data for specific vendor, donor and item
 
 Test network solution
