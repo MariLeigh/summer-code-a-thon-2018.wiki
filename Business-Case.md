@@ -148,6 +148,7 @@ check back frequently
 
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
 
+* vendor can update a unite description as needed
 * vendor is able to change list of available items if time is out of stock or unavailable - check box for out of stock to temporarily remove it from the list
 * vendor offers a pick up option in addition to shipping
 * send notifications to donor and vendor to keep them updated on progress of the transaction
@@ -191,6 +192,7 @@ Receiver Node
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
 **Section 4 - Assumptions**
+* for mvp - vendor is shipping in country
 * vendors in our marketplace can deal with things like taxes and import/export fees if they are trying to ship items to another country
 * donor has a wallet and has ether in order to start
 * vendor is trusted
