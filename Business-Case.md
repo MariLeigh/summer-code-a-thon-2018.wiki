@@ -112,53 +112,34 @@ DB solutions
 * We figured out how to connect Ganache to Metamask in order to use the test keys that Ganache provides, this is done in the Settings of Ganache by changing the port number to 8545 and then changing the settings in Metamask to use port 8545, this is fine for private testing purposes but for general testing purposes we have decided to use Ropsten as our test network instead since Swarm cannot connect to Ganache. Rashin and Laura already have nodes in the Ropsten network and can connect to Swarm, Perla to set up a Ropsten node and deploy the smart contracts there.: https://swarm-guide.readthedocs.io/en/latest/introduction.html
 
 * Smartcontracts will store hashes and will hold data for specific vendor, donor and item
-
-Test network solution
-
-* We will be using Ganache:https://truffleframework.com/docs/ganache/using
-
-Alternative DB:
-* Cloud solution is an alternative
-* Big Chain DB
-* Ties DB
-
-Questions
--First of all I was not sure if the application is going to be fully decentralized or just the blockchain part? I mean are we going to serve the front end in a decentralized way too?
-* A centralized front end is possible, but there are limitations: a special browser is needed AND we'd have to manage private keys
-* Ethereum swarm is used for most applications at this time
-* Metamask is used in a decentralized solution
-* proposal is to stay with IPSF for now and then move to Ethereum swarm
-
--Are we going to use IPFS for storing any kind of data? (items, users and their properties , users history,  rating…) 
-* yes, we are using IPFS to store all data front end pages and back end data
--If we’ll use IPFS for storing every types of data, are all their hashes going to be stored in the blockchain or somewhere else?
-* Yes, the hashes for all data will be on blockchain along with the state of the smart contract
-
-Receiver Node
-* Ask for Anna: how can we use Infura or Metamask to leverage the ethereum nodes from a cell phone, and still be able to have an account for the receiver 1) they don't need to install their own node 2) they can still have an account
-* Receiver page will be a wrapper on top of this functionality
-* Anna to look into the whether the wallet is needed for a receiver
-
 3 types of smart contract
 When a donor wants to select an item
 When a vendor has to be paid (after the donor selects it and receiver marks it as received)
 When the the vendor adds items to the catalog
 
+**Test network solution**
+
+* We will be using Ganache:https://truffleframework.com/docs/ganache/using
+
 In the final MVP - front end will call Swarm
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
-Copy for Receiver on screen 2
+**Copy**
+RECEIVER
+Copy for Receiver on screen 2 - IN PROGRESS
 Link to Mozilla
-Copy for Receiver on screen 6
+Copy for Receiver on screen 6 - IN PROGRESS
 check back in 2-3 to confirm shipping or that you need to order another item
 
-Copy for Vendor on screen 2
+DONOR
+Copy for Vendor on screen 2 - IN PROGRESS
+Copy for Donor on screen 4 - IN PROGRESS
+non refundable, final price, purchase
 
-Copy for Donor on screen 2
-Copy for Donor on screen 4
-non refunable, final price, purchase
-Copy for Donor on screen 6
+VENDOR
+Copy for Donor on screen 2 - IN PROGRESS
+Copy for Donor on screen 6 - IN PROGRESS
 check back frequently
 
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
@@ -184,6 +165,24 @@ check back frequently
 * Onboarding video using Animaker
 * an email notification to receiver that they need to log into the website to confirm the order
 * Receiver will be automatically signed up for an Ethereum wallet as part of the onboarding - decided this is not part of MVP
+
+**Questions**
+-First of all I was not sure if the application is going to be fully decentralized or just the blockchain part? I mean are we going to serve the front end in a decentralized way too?
+* A centralized front end is possible, but there are limitations: a special browser is needed AND we'd have to manage private keys
+* Ethereum swarm is used for most applications at this time
+* Metamask is used in a decentralized solution
+* proposal is to stay with IPSF for now and then move to Ethereum swarm
+
+-Are we going to use IPFS for storing any kind of data? (items, users and their properties , users history,  rating…) 
+* yes, we are using IPFS to store all data front end pages and back end data
+-If we’ll use IPFS for storing every types of data, are all their hashes going to be stored in the blockchain or somewhere else?
+* Yes, the hashes for all data will be on blockchain along with the state of the smart contract
+
+Receiver Node
+* Ask for Anna: how can we use Infura or Metamask to leverage the ethereum nodes from a cell phone, and still be able to have an account for the receiver 1) they don't need to install their own node 2) they can still have an account
+
+* Receiver page will be a wrapper on top of this functionality
+* Anna to look into the whether the wallet is needed for a receiver
 
 _It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples. This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality. Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert. Example of the requirements not obvious thru user stories: performance, hardware, connectivity, privacy etc._
 
@@ -211,6 +210,11 @@ References:
 * https://www.invisionapp.com/blog/user-experience-blockchain/?utm_campaign=Weekly%20Digest&utm_source=hs_email&utm_medium=email&utm_content=58417390&_hsenc=p2ANqtz-8B3sdUR9deuDNL9QOY2nlxqlHAa4l0fCz58Zu2Jll2qNKtd9ZcfmzUF3XMljr4g2ZDAcNi3lhz5885xhIOpCgK7EXmhg&_hsmi=58417390
 * http://bitcoinafrica.io/bitcoin-in-africa/
 
+Alternative DB (for future consideration:
+* Cloud solution is an alternative
+* Big Chain DB
+* Ties DB
+
 _Please use this section to add references for standards or well-defined mechanisms. In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs). Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary. It is highly suggested that you define any terms, abbreviations that are not commonly used in order to ensure that your user story is understood properly._
 
 _Provide a list of acronyms, their expansions, and what they actually mean in general language here. Define any terms that are specific to your problem domain. If there are devices, appliances, or software stacks that you expect to interact with Hyperledger, list them here._
@@ -228,3 +232,5 @@ The idea would be to have a receiver put out a request --> a donor/pool of donor
 This escrow fund could be contributed to by a pool of donors
 
 * How are the 3rd party supply chain service providers (delivery companies or mail services) monitored and controlled so that they aren't overcharging? I know that this can be an issue for a number of impoverished areas and controlling their margin via the blockchain may lead to limiting the number of providers willing to work with the vendors
+
+Images: See Slack Channel for Images: https://shescoding.slack.com/messages/GC4RGNNC9/files/UBL4269TK/?
