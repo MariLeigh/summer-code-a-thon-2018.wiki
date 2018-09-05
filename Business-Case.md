@@ -131,6 +131,7 @@ RECEIVER
 Link to Mozilla
 * Copy for Receiver on screen 6 - IN PROGRESS
 check back in 2-3 to confirm shipping or that you need to order another item
+* Steps for using metamask
 
 DONOR
 * Copy for Vendor on screen 2 - IN PROGRESS
