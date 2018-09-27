@@ -126,28 +126,6 @@ In the final MVP - front end will call Swarm
 
 _Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related. Please list requirements per user story. It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure: * The manufacturer has sourced the correct ingredients * The manufacturer has combined the ingredients correctly * The manufacturer has tested the finished product and recorded the results for later audit * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help._
 
-**COPY**
-RECEIVER
-* Copy for Receiver on screen 2 - IN PROGRESS
-Link to Mozilla
-* Copy for Receiver on screen 6 - IN PROGRESS
-check back in 2-3 to confirm shipping or that you need to order another item
-* Steps for using metamask
-
-DONOR
-* Copy for Vendor on screen 2 - IN PROGRESS
-* Copy for Donor on screen 4 - IN PROGRESS
-non refundable, final price, purchase
-
-VENDOR
-* Copy for Donor on screen 2 - IN PROGRESS
-You are about to change a lift in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
-
-A couple of requirements to sell in RemitMart: An **Ethereum Account** and **Metamask downloaded** - once downloaded you'll come back here and get your RemitMart Account set up.
-
-* Copy for Donor on screen 6 - IN PROGRESS
-check back frequently
-
 **Section 3 - Future Requirements For Consideration (not for MVP) - IN PROGRESS**
 
 * vendor can update a unite description as needed
