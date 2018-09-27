@@ -1,4 +1,4 @@
-# This content is linked to the[Figma wireframes](https://www.figma.com/file/0ab0MM3NfF8SZDCaoJ0903Wm/RemitMart-explorations?node-id=0%3A1)
+This content is linked to the [Figma wireframes](https://www.figma.com/file/0ab0MM3NfF8SZDCaoJ0903Wm/RemitMart-explorations?node-id=0%3A1)
 
 RECEIVER
 * Copy for Receiver on screen 2 - IN PROGRESS
