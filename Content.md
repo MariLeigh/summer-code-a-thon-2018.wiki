@@ -1,6 +1,41 @@
 This content is linked to the [Figma wireframes](https://www.figma.com/file/0ab0MM3NfF8SZDCaoJ0903Wm/RemitMart-explorations?node-id=0%3A1)
 
 RECEIVER
+
+Intro
+Post Sign In - Start
+Post Sign In - Donate
+
+PERSONAL STORIES
+* I'm Suzanne - I'm a high-energy 24 years old and working to raise my little boy Tommy. Favorite activity is walking to the local park and playing on the swing set
+* I'm Jacob - I'm a 80 year old widow who loves old cars and the watching the Puget Sound
+* I'm Larry a lifetime machinist between jobs at the moment and madly in love with my wife June
+* I'm Carly, mother of 4 amazing children and doing my best to raise them to be compassionate individuals
+ 
+Post Sign In - Dash
+Prompted to Sign In
+Sign In Steps Page
+Donate Page - Prompt to Sign In
+Successful order
+Confirm order
+Donate page - signed in
+Donate page - pre sign in 
+### Pre Sign In
+
+INSPIRING MESSAGE 
+* Welcome to RemitMart - where an opportunity awaits for each and every one of us to build a stronger community.
+
+CALL TO ACTION
+* How can the community support you today?
+Pre Sign In
+
+
+INSPIRING MESSAGE
+* Welcome to RemitMart - where an opportunity awaits for each and every one of us to build a stronger community.
+
+CALL TO ACTION
+* How can the community support you today?
+
 * Copy for Receiver on screen 2 - IN PROGRESS
 Link to Mozilla
 * Copy for Receiver on screen 6 - IN PROGRESS
@@ -14,7 +49,7 @@ non refundable, final price, purchase
 
 VENDOR
 * Copy for Donor on screen 2 - IN PROGRESS
-You are about to change a lift in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
+You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
 
 A couple of requirements to sell in RemitMart: An **Ethereum Account** and **Metamask downloaded** - once downloaded you'll come back here and get your RemitMart Account set up.
 
