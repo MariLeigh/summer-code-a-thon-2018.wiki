@@ -64,6 +64,8 @@ Options
 Our Story
 * RemitMart started with a small community of female technologists, passionate about a potential solution that could connect people in need with people who can help without a personal connection. The goal is for the community to go wide, across the global, and we're eager to have you along for the ride
 
+### Vendor Create Food Package
+* If helpful, here was the sample package we have: 
 * Copy for Donor on screen 2 - IN PROGRESS
 You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
 
