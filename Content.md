@@ -56,10 +56,13 @@ Inspiring Message
 Call to Action
 * How can the community support you today?
 
-Looking to donate: buy groceries for a person in need
-Looking to sell: place your items in the marketplace for purchase
-Looking to ask: request groceries to be purchased for you by someone in the community
+Options
+* Looking to donate: buy groceries for a person in need
+* Looking to sell: place your items in the marketplace for purchase
+* Looking to ask: request groceries to be purchased for you by someone in the community
 
+Our Story
+* RemitMart started with a small community of female technologists, passionate about a potential solution that could connect people in need with people who can help without a personal connection. The goal is for the community to go wide, across the global, and we're eager to have you along for the ride
 
 * Copy for Donor on screen 2 - IN PROGRESS
 You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
