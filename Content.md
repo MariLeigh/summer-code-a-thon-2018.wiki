@@ -48,6 +48,19 @@ DONOR
 non refundable, final price, purchase
 
 VENDOR
+### Vendor Pre-Sign In
+
+Inspiring Message
+* Welcome to RemitMart - where an opportunity awaits for each and every one of us to build a stronger community.
+
+Call to Action
+* How can the community support you today?
+
+Looking to donate: buy groceries for a person in need
+Looking to sell: place your items in the marketplace for purchase
+Looking to ask: request groceries to be purchased for you by someone in the community
+
+
 * Copy for Donor on screen 2 - IN PROGRESS
 You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
 
