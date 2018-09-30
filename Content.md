@@ -66,6 +66,10 @@ Our Story
 
 ### Vendor Create Food Package
 * If helpful, here was the sample package we have: 
+
+This basket includes 1 pound of coffee, half pound of sugar, 4 cans of black beans, 2 cans of green beans, 2 pounds of quinoa, 2 pounds of pasta, 2 jars of pasta sauce, 4 cans of chicken, 1 bag of crackers, 2 cans of peaches, 2 cans of pears, 6 granola bars, and 1 package of chocolate chip cookies.
+
+
 * Copy for Donor on screen 2 - IN PROGRESS
 You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
 
