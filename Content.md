@@ -66,9 +66,9 @@ This basket includes 1 pound of coffee, half pound of sugar, 4 cans of black bea
 You are about to change a life in your community. Anyone around the world can purchase your goods for someone in need.  All you have to do is list your items, document the shipment, and get paid!
 
 # DONOR
-## * Copy for Donor on screen 2 - IN PROGRESS
+## Copy for Donor on screen 2
 
 A couple of requirements to sell in RemitMart: An **Ethereum Account** and **Metamask downloaded** - once downloaded you'll come back here and get your RemitMart Account set up.
 
-## * Copy for Donor on screen 6 - IN PROGRESS
+## Copy for Donor on screen 6
 check back frequently
