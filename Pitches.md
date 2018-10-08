@@ -19,7 +19,7 @@ We participated in a summer code-a-thon with the She's Coding MeetUp and our all
 * RemitMart was built to fulfill that need - a marketplace where people can request goods/services they need and anyone across the global community can purchase that good for the person in need
 * Using a blockchain build (Ethereum), every aspect of this transaction and the good/service is documented in an immutable record eliminating the need for trust or an intermediary to confirm each step in the process from the request, to the purchase, to the shipment and receipt to finally vendor payment 
 * RemitMart could take participants in this marketplace from millions to billions and marketplace value from billions to trillions. 
-### Ask
+## Ask
 * We're looking to answer the "what's next? question if we want to keep moving this product forward. 
 
 Resource for population totals: http://www.pewglobal.org/interactives/global-population-by-income/
