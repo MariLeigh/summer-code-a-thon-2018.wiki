@@ -1,8 +1,8 @@
-# Selling our Skills: Scenario - someone comes up to our table at Code Fellows interested in hearing more about the product
-## 30-60 second pitch
-* Are you familiar with Remittances? Sending money across boards back to friends and family in need? The idea is to expand the giving base by removing the trust found in established friend/family relationships
-* We have built a blockchain-based online marketplace that connects people in need with people looking to purchase requested goods and services for folks. The distributed structure of the app removes the need for trust between the participating parties.
-* We've had amazing resources come together to build this product: design with Figma, full stack development using React and Java Script, and blockchain development with Solidity. 
+# Selling our Skills
+## 30-60 second pitch: : Scenario - someone comes up to our table at Code Fellows interested in hearing more about the product
+* Are you familiar with remittances? Sending money across boarders home to friends and family in need? The idea is to expand this giving base by removing the trust found in established friend/family relationships
+* We have built a blockchain-based online marketplace that connects people in need with people looking to purchase requested goods and services for folks. The distributed structure of the app removes the need for trust between the participants
+* We've had amazing resources come together to build this product: design with Figma, full stack development using React and Java Script, and blockchain development with Solidity. **NEED TO ADD OTHER TOOLS**
 
 Is there a specific aspect that you're interested in? If not, we're happy to show you through the **user experience for a vendor placing a a good/service on the marketplace** to give you a sense of the build.
 
@@ -13,14 +13,14 @@ We participated in a summer code-a-thon with the She's Coding MeetUp and our all
 
 ## 3 minute high level overview of your space/business/problem
 ### Overview of space/product
-* Remittances: sending money across boards to friends and family was a 500 billion dollar market in 2015 with 230 million participants (3% of the world's population).
+* Remittances: sending money across boards to friends and family was a 500 billion dollar market in 2015 with 230 million participants (3% of the world's population)
 * The question is, if you took trust out of the picture - how many more people could we get to engage in this marketplace - expanding beyond friends and family?
-* How many of us would be willing to give if we knew the money was going towards something that a person has asked for and has self-identified the need?
+* How many of us would be willing to give if we knew the money was going towards something that a person has asked for?
 * RemitMart was built to fulfill that need - a marketplace where people can request goods/services they need and anyone across the global community can purchase that good for the person in need
-* Using a blockchain build (Ethereum), every aspect of this transaction and the good/service is documented in an immutable record eliminating the need for trust or an intermediary to confirm each step in the process from the request, to the purchase, to the shipment and receipt to finally vendor payment 
+* Using a blockchain build (Ethereum), every aspect of this transaction and the shipment of the good/service is documented in an immutable record eliminating the need for trust or an intermediary to confirm each step in the process: from the request, to the purchase, to the shipment/receipt of the good, to finally vendor payment 
 * RemitMart could take participants in this marketplace from millions to billions and marketplace value from billions to trillions. 
 ## Ask
-* We're looking to answer the "what's next? question if we want to keep moving this product forward. 
+* We're looking to answer the "what's next?" if we want to keep moving this product forward. 
 
 Resource for population totals: http://www.pewglobal.org/interactives/global-population-by-income/
 Remittance #s reference can be found in the business case
