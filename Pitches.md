@@ -27,6 +27,8 @@ Questions they will likely as:
 * what is the business plan?
 * have you established an entity?
 * what funding mechanisms have you considered?
+* MVP: within the US, Ether holders, non parishables goods
+* Future: cross border transactions, streamlining user experience, additional goods and services, multiple crypto-currencies
 
 Resource for population totals: http://www.pewglobal.org/interactives/global-population-by-income/
 Remittance #s reference can be found in the business case
