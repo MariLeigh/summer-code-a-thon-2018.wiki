@@ -2,7 +2,7 @@
 ## 30-60 second pitch: : Scenario - someone comes up to our table at Code Fellows interested in hearing more about the product
 * Are you familiar with remittances? Sending money across boarders home to friends and family in need? The idea is to expand this giving base by removing the trust found in established friend/family relationships
 * We have built a blockchain-based online marketplace that connects people in need with people looking to purchase requested goods and services for folks. The distributed structure of the app removes the need for trust between the participants
-* We've had amazing resources come together to build this product: design with Figma, full stack development using React and Java Script, and blockchain development with Solidity. **NEED TO ADD OTHER TOOLS**
+* We've had amazing resources come together to build this product: design with Figma, full stack development using React and Java Script, and blockchain development with Solidity, Swarm. **NEED TO ADD OTHER TOOLS**
 
 Is there a specific aspect that you're interested in? If not, we're happy to show you through the **user experience for a vendor placing a a good/service on the marketplace** to give you a sense of the build.
 
