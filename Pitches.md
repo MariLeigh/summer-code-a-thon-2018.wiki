@@ -22,6 +22,12 @@ We participated in a summer code-a-thon with the She's Coding MeetUp and our all
 ## Ask
 * We're looking to answer the "what's next?" if we want to keep moving this product forward. 
 
+Questions they will likely as:
+* pay for promotion for vendor or advertisements for non profits?
+* what is the business plan?
+* have you established an entity?
+* what funding mechanisms have you considered?
+
 Resource for population totals: http://www.pewglobal.org/interactives/global-population-by-income/
 Remittance #s reference can be found in the business case
 
