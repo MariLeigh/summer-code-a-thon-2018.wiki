@@ -34,3 +34,10 @@ Questions they will likely as:
 Resource for population totals: http://www.pewglobal.org/interactives/global-population-by-income/
 Remittance #s reference can be found in the business case
 
+Recommendations
+* partnerships with grocery chains
+* think about mobile application for vendors that do the conversion 
+* money transmitter licenses will be needed
+* MVP - stick with one state
+* we could copy write the code, but no IP considerations
+* look at UN refugee camps - could be an opportunity for engaging with a pre-established solution
