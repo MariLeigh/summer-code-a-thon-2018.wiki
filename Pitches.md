@@ -41,3 +41,21 @@ Recommendations
 * MVP - stick with one state
 * we could copy write the code, but no IP considerations
 * look at UN refugee camps - could be an opportunity for engaging with a pre-established solution
+
+* wallets will be the next step
+* charitable giving - do good with your crypto
+*demographics of those that are into cypto are those into giving
+* commericial coventure laws - promotion of RedCross etc.  (going through this effort could get them tax benefits)
+* make it competitive Steve vs John using crypto
+* form as a non profit that is pursuing as a charitable purpose
+* for profit angle - merchants helping them engage  (engage with Coinbase or Earn.com - Brave browser -using their API to get cash, Groupon vendors)
+* Foam space - application for geo mapping that on the blockchain
+* productize with 
+* metamask puts money in control of users - keep it that way
+* make it easy for Vendors to get a wallet (collect an email account
+* Dax would need to look into the smart
+* "point in need"
+* look at connecting with shelters first to replace the "Vendor"
+* look at UnitedWay of Seattle 
+* Joseph Williams
+* Women in Blockchain for PerkinsCoie
