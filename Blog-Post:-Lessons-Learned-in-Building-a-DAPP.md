@@ -25,4 +25,7 @@ Ensure that your product is solving a real problem is an old adage that fits
 
 ## Tech Stack
 ### Full Stack Web Development
+1. How do you balance the distributed ideaology of an app with practical product build.
 ### Blockchain Development
+1. How do you select the blockchain solution that is right for the project?
+2. How do you select the test network?
